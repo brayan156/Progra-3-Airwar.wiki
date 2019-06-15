@@ -10,5 +10,5 @@ _Yo como usuario quiero que se generen rutas aleatorias, con distancias diferent
 _Yo como usuario quiero poder disparar mediante una barra que se mueva aleatoriamente, para aumentar la dificultad del juego._
 ## **6. Colisiones** ##
 _Yo como usuario quiero poder destruir mis aviones para poder aumentar el peligro de mis rutas._
-## **7. Stats **##
+## **7. Stats ** ##
 _Yo como usuario quiero tener en pantalla mis estadisticas de juego, para poder saber mis puntuaciones y aviones vivos._
