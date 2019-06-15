@@ -1,1 +1,4 @@
-q
+## No aparece imágen.
+Otro bug fue que no aparecían las imágenes cargadas en los ImageView del FXML, se resolvía refrescando eclipse, pero aveces este duraba bastante en notar el cambio por lo que era necesario abrir el FXML en código para actualizarlo de forma manual.
+## Variables gráficas nulas.
+En el Controller del FMLX era necesario inicializar las variables antes de poder realizar acciones sobre ellas, al igual que con todas las demás variables. Hubo mucha pérdida de tiempo encontrando un error de porqué daba error al intentar dibujar un avion, pues enviaba nulo, pero aún así aparecía que existían, igualmente el porqué de que en los labels, para datos adicionales, no se actualizaba la información.
