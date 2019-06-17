@@ -4,13 +4,11 @@ Escuela de ingeniería en computadores
 
 Algoritmos y Estructuras de Datos I (CE 2103)
 
-Proyecto 2
+Proyecto 3
 
 Profesor: Isaac Ramírez Herrera
 
 Estudiantes:
-
-Aldo Cambronero Ureña – 2018099813
 
 Shakime Richards Sparks – 2018170667
 
